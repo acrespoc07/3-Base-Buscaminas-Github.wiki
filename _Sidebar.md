@@ -1,1 +1,2 @@
+[Manual de Usuario](https://github.com/acrespoc07/3-Base-Buscaminas-Github/wiki/Manual-de-Usuario)
 ![BUSCAMINAS](https://banner2.kisspng.com/20180616/jix/kisspng-computer-icons-icon-design-clip-art-minesweeper-5b25d6b6f288e1.5380993515292064549934.jpg)
