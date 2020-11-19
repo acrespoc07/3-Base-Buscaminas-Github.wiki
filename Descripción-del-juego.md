@@ -3,4 +3,4 @@
 
 # PROCESO ->
 ## Por cada casilla que se abra se mostrará el número de minas que hay al rededor de esa casilla :+1: 
-
+## Si caes en una mina, perderás :-1: 
